@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Rizwan Khan. Data engineering and forecasting, from Multan.">
+  <rect width="840" height="220" rx="8" fill="#F5F3EA"/>
+
+  <!-- quiet sunrise -->
+  <path d="M690 112 a38 38 0 0 1 76 0 Z" fill="#E07A3F"/>
+  <rect x="656" y="116" width="144" height="2" rx="1" fill="#CFC8B8"/>
+
+  <g font-family="Georgia, 'Times New Roman', 'Liberation Serif', 'Noto Serif', serif">
+    <text x="56" y="112" font-size="56" fill="#2C2A25">Rizwan Khan</text>
+    <text x="56" y="166" font-size="30" fill="#6A655A">Data engineering and forecasting, from Multan.</text>
+  </g>
+</svg>
