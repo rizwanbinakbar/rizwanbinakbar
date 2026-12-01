@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/header.gif" width="100%" alt="Welcome to Rizwan's Homepage">
+<img src="assets/background.gif" width="100%" alt="Welcome to Rizwan's Homepage">
 
 <br>
 
