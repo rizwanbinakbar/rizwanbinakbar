@@ -1,4 +1,4 @@
-<picture> <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg"> <img src="header-light.svg" width="100%" alt="Rizwan Khan. Data engineering and forecasting, from Multan."> </picture> <br>
+<picture> <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"> <img src="assets/header-light.svg" width="100%" alt="Rizwan Khan. Data engineering and forecasting, from Multan."> </picture> <br>
 
 I'm Rizwan, and I go by Jan. I study Artificial Intelligence at Emerson University Multan (class of 2028) and work as a Data Analytics Engineer at HashTurn. I care about dependable data pipelines and forecasting problems close to home.
 
