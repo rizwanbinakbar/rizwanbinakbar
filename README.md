@@ -3,7 +3,7 @@
 </p>
 
 
-I'm Rizwan. I study Artificial Intelligence at Emerson
+I study Artificial Intelligence at Emerson
 University Multan (class of 2028) and work as a Data
 Analytics Engineer at HashTurn (Contract).
 
