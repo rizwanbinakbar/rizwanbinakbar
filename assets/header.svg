@@ -1,0 +1,48 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 840 220"
+     role="img"
+     aria-label="Rizwan Khan — Data Analytics, Data Engineering, Research">
+
+  <rect width="840" height="220" fill="#EAE4D7"/>
+
+  <!-- Abstract sculptural form -->
+  <circle cx="750" cy="110" r="112" fill="#B95F40"/>
+
+  <path d="M650 220
+           C680 160 665 95 715 30
+           C750 -15 805 0 840 18
+           L840 220 Z"
+        fill="#292820"/>
+
+  <path d="M690 220
+           C720 165 700 112 744 62"
+        fill="none"
+        stroke="#DDA27A"
+        stroke-width="1.5"
+        opacity=".8"/>
+
+  <!-- Name -->
+  <text x="48" y="105"
+        font-family="Bodoni 72, Didot, Georgia, serif"
+        font-size="76"
+        font-weight="normal"
+        letter-spacing="-3.5"
+        fill="#292820">
+    Rizwan Khan
+  </text>
+
+  <!-- Thin divider -->
+  <line x1="52" y1="132" x2="520" y2="132"
+        stroke="#B9AE99"
+        stroke-width="1"/>
+
+  <!-- Subtitle -->
+  <text x="50" y="166"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22"
+        fill="#625D50">
+    Data Analytics | Data Engineering | Research
+  </text>
+
+</svg>
